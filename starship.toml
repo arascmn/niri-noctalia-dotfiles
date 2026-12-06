@@ -1,58 +1,40 @@
 # Starship Prompt — Kanagawa Dragon Theme
-# Copy to ~/.config/starship.toml
 
-# General
 format = """
-$os\
-$username\
-$hostname\
-$directory\
-$git_branch\
-$git_status\
-$cmd_duration\
-$line_break\
-$character"""
+\\[$os\\] \\[$username\\] \\[$hostname\\] \\[$directory\\] \\[$git_branch\\] \\[$git_status\\] \\[$cmd_duration\\]\n$character"""
 
-# Right prompt (optional)
 right_format = "$time"
 
-# --- Modules ---
-
-# OS symbol (NixOS/Ubuntu/Arch)
 [os]
 style = "bold #8ba4b0"
-format = "[$symbol] "
+format = "ubuntu"
+disabled = false
 
-# Username (hide if default)
 [username]
 style_user = "bold #c4b28a"
 style_root = "bold #c4746e"
-format = "[$user] "
-show_always = false
+format = "$user"
+show_always = true
 
-# Hostname (hide if local)
 [hostname]
-ssh_only = true
+ssh_only = false
 style = "bold #8992a7"
-format = "@[$hostname] "
+format = "$hostname"
 
-# Directory
 [directory]
 style = "bold #c5c9c5"
 truncation_length = 3
 truncate_to_repo = false
-format = "[$path] "
+format = "$path"
 
-# Git branch
 [git_branch]
 symbol = " "
 style = "bold #a292a3"
-format = "[$symbol$branch] "
+format = "$symbol$branch"
 
-# Git status
 [git_status]
 style = "bold #b6927b"
-format = '([$all_status$ahead_behind]) '
+format = "$all_status$ahead_behind"
 conflicted = "⚔ "
 ahead = "↑ "
 behind = "↓ "
@@ -62,33 +44,29 @@ stashed = "$"
 modified = "!"
 deleted = "✘ "
 
-# Command duration (show if > 2s)
 [cmd_duration]
 min_time = 2000
 style = "bold #87a987"
-format = "[$duration] "
+format = "$duration"
 
-# Time (right prompt)
 [time]
 disabled = false
 time_format = "%H:%M"
 style = "bold #514346"
 format = "[$time] "
 
-# Character (prompt symbol)
 [character]
 success_symbol = "[➜](bold #87a987)"
 error_symbol = "[➜](bold #c4746e)"
 vicmd_symbol = "[❮](bold #b6927b)"
 
-# Disable unwanted modules
 [package]
 disabled = true
 [nodejs]
 disabled = true
 [rust]
 disabled = true
-[go]
+[golang]
 disabled = true
 [python]
 disabled = true
@@ -112,33 +90,17 @@ disabled = true
 disabled = true
 [erlang]
 disabled = true
-[flutter]
-disabled = true
-[gradle]
-disabled = true
 [haskell]
 disabled = true
 [java]
 disabled = true
 [julia]
 disabled = true
-[nim]
-disabled = true
-[nix_shell]
-disabled = true
-[ocaml]
-disabled = true
 [php]
 disabled = true
 [perl]
 disabled = true
-[purescript]
-disabled = true
 [ruby]
 disabled = true
 [swift]
-disabled = true
-[terraform]
-disabled = true
-[zig]
 disabled = true
