@@ -19,7 +19,7 @@ input {
 layout {
     gaps 12
     center-focused-column "never"
-    background-color "#ffffff"
+    background-color "#181616"
 
     preset-column-widths {
         proportion 0.33333
@@ -71,7 +71,7 @@ spawn-at-startup "xwayland-satellite"
 
 
 // Change path of screenshots saving
-screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+screenshot-path "$(xdg-user-dir PICTURES)/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 animations {
     // Uncomment to turn off all animations.
@@ -108,6 +108,15 @@ window-rule {
     open-floating true
 }
 
+window-rule {
+    match app-id="kitty"
+    swallow "kitty" "kitty"
+}
+
+window-rule {
+    match app-id="org.wezfurlong.wezterm"
+    swallow "wezterm" "wezterm"
+}
 
 //change these binds if you want diffrent keys
 binds {
@@ -133,6 +142,8 @@ binds {
     XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "10%-"; }
 
     Mod+O repeat=false { toggle-overview; }
+
+    Mod+Grave { toggle-scratchpad; }
 
     Mod+C repeat=false { close-window; }
 
@@ -267,7 +278,7 @@ binds {
     Ctrl+Alt+Delete { quit; }
 
     Mod+Shift+P { power-off-monitors; }
-    Mod+Alt+R { spawn "/home/noclue/record.sh"; }
+    Mod+Alt+R { spawn "~/record.sh"; }
 
 }
 
