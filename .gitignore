@@ -1,0 +1,48 @@
+# Git ignore for Niri + Noctalia dotfiles
+
+# Cache & temporary files
+*.cache
+*.tmp
+*.swp
+*~
+*.bak
+*.backup
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local overrides (user-specific settings that shouldn't be shared)
+*.local.conf
+*.local.kdl
+*.local.json
+local-*.conf
+local-*.kdl
+local-*.json
+
+# Noctalia runtime cache (referenced by kitty config)
+.cache/noctalia/
+
+# Kitty session/state files (if any)
+kitty/session-*.conf
+
+# Fastfetch cache (if any)
+fastfetch/.cache/
+
+# Backup directories
+backups/
+*.tar.gz
+*.tar.bz2
+*.zip
+
+# Logs
+*.log
+
+# IDE/Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
