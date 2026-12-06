@@ -145,9 +145,9 @@ killp() {
     pkill -f "$1"
 }
 
-# Weather (wttr.in)
+# Weather (wttr.in) - Set WEATHER_CITY in ~/.bashrc.local or env
 weather() {
-    curl -s "wttr.in/${1:-}?format=3"
+    curl -s "wttr.in/${WEATHER_CITY:-${1:-}}?format=3"
 }
 
 # Cheat sheet (cheat.sh)
