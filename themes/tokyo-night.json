@@ -1,0 +1,13 @@
+{
+  "name": "Tokyo Night",
+  "background": "#1a1b26",
+  "foreground": "#a9b1d6",
+  "primary": "#7aa2f7",
+  "secondary": "#9ece6a",
+  "accent": "#e0af68",
+  "error": "#f7768e",
+  "surface": "#1a1b26",
+  "surface_variant": "#24283b",
+  "on_surface": "#a9b1d6",
+  "outline": "#414868"
+}

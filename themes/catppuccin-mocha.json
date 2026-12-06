@@ -1,0 +1,13 @@
+{
+  "name": "Catppuccin Mocha",
+  "background": "#1e1e2e",
+  "foreground": "#cdd6f4",
+  "primary": "#89b4fa",
+  "secondary": "#a6e3a1",
+  "accent": "#f9e2af",
+  "error": "#f38ba8",
+  "surface": "#1e1e2e",
+  "surface_variant": "#313244",
+  "on_surface": "#cdd6f4",
+  "outline": "#585b70"
+}

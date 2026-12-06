@@ -1,0 +1,13 @@
+{
+  "name": "Kanagawa Dragon",
+  "background": "#181616",
+  "foreground": "#c5c9c5",
+  "primary": "#8ba4b0",
+  "secondary": "#87a987",
+  "accent": "#c4b28a",
+  "error": "#c4746e",
+  "surface": "#181616",
+  "surface_variant": "#241e1f",
+  "on_surface": "#c5c9c5",
+  "outline": "#514346"
+}
