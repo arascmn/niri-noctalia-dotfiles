@@ -268,9 +268,9 @@ binds {
 
     Mod+W { toggle-column-tabbed-display; }
 
-    Mod+Shift+S { screenshot; }
-    Ctrl+Print { screenshot-screen; }
-    Alt+Print { screenshot-window; }
+    Mod+Shift+S { spawn "sh" "-c" "~/niri-noctalia-dotfiles/scripts/screenshot.sh region"; }
+    Ctrl+Print { spawn "sh" "-c" "~/niri-noctalia-dotfiles/scripts/screenshot.sh screen"; }
+    Alt+Print { spawn "sh" "-c" "~/niri-noctalia-dotfiles/scripts/screenshot.sh window"; }
 
     Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
