@@ -32,26 +32,26 @@ layout {
 
     focus-ring {
         on
-        width 3
-	active-color "#ff8c0050"
-        inactive-color "#ff8c0070"
+        width 4
+        active-color "#8ba4b080"
+        inactive-color "#51434680"
     }
 
     border {
         on
-        width 1
-        active-color "#ff8c0020"
-        inactive-color "#ff8c0020"
-        urgent-color "#ff8c00"
-
+        width 2
+        active-color "#8ba4b0"
+        inactive-color "#514346"
+        urgent-color "#c4746e"
+        radius 12
     }
 
     shadow {
 	on
-        softness 20
-        spread 3
-        offset x=0 y=4
-        color "#000000aa"
+        softness 30
+        spread 5
+        offset x=0 y=8
+        color "#000000cc"
     }
 
     struts {

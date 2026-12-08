@@ -48,11 +48,16 @@
     "bar": {
         "autoHideDelay": 500,
         "autoShowDelay": 150,
-        "backgroundOpacity": 0.4,
+        "backgroundOpacity": 0.25,
         "barType": "floating",
+        "blur": {
+            "enabled": true,
+            "radius": 20,
+            "passes": 3
+        },
         "capsuleColorKey": "primary",
         "capsuleOpacity": 0.09,
-        "contentPadding": 0,
+        "contentPadding": 8,
         "density": "default",
         "displayMode": "always_visible",
         "enableExclusionZoneInset": true,
@@ -61,14 +66,14 @@
         "frameThickness": 8,
         "hideOnOverview": false,
         "marginHorizontal": 12,
-        "marginVertical": 4,
+        "marginVertical": 8,
         "middleClickAction": "none",
         "middleClickCommand": "",
         "middleClickFollowMouse": false,
         "monitors": [],
         "mouseWheelAction": "none",
         "mouseWheelWrap": true,
-        "outerCorners": false,
+        "outerCorners": true,
         "position": "top",
         "reverseScroll": false,
         "rightClickAction": "settings",
@@ -79,7 +84,7 @@
         "showOnWorkspaceSwitch": true,
         "showOutline": true,
         "useSeparateOpacity": true,
-        "widgetSpacing": 1,
+        "widgetSpacing": 8,
         "widgets": {
             "center": [
                 {
